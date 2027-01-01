@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "jobs": [
     {
       "category": "sri-lanka",
@@ -45,34 +45,29 @@
     },
     {
       "category": "sri-lanka",
-      "title": "DevOps Engineer - Ecommerce",
-      "company": "Next",
+      "title": "Associate Lead DevOps Engineer | Colombo, LK",
+      "company": "London Stock Exchange Group",
       "location": "Colombo, LK",
       "salary": null,
-      "url": "https://www.levels.fyi/jobs?jobId=3q5zim9oj8ntz",
+      "url": "https://www.efinancialcareers.com/jobs-Sri_Lanka-Colombo-Associate_Lead_DevOps_Engineer.id25062112",
       "relocation": false,
       "tags": [
         "DevOps",
         "Cloud",
-        "Azure",
-        "Kubernetes",
+        "AWS",
         "Terraform",
-        "Docker",
         "CI/CD",
         "Platform",
-        "Go",
-        "Linux",
-        "GitOps",
-        "Helm"
+        "Python"
       ]
     },
     {
       "category": "sri-lanka",
-      "title": "DevOps Training Tutor Required in Gampaha and Online",
+      "title": "DevOps Training Required in Kalutara",
       "company": "UrbanPro.com",
-      "location": "Gampaha, LK",
+      "location": "Kalutara, LK",
       "salary": null,
-      "url": "https://jobs.urbanpro.com/sri-lanka/gampaha/devops-training-tutor-required-in-gampaha-and-online-in-belummahara-jct-21383319/68345948",
+      "url": "https://jobs.urbanpro.com/sri-lanka/kalutara/devops-training-required-in-kalutara-in-western-province-21297458/68180838",
       "relocation": false,
       "tags": [
         "DevOps",
@@ -93,6 +88,27 @@
     },
     {
       "category": "sri-lanka",
+      "title": "Associate Technical Lead - Azure DevOps",
+      "company": "99x",
+      "location": "LK",
+      "salary": null,
+      "url": "https://jobcenter.lk/jobs/associate-technical-lead-azure-devops-ybubyahdrb",
+      "relocation": false,
+      "tags": [
+        "DevOps",
+        "Cloud",
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Docker",
+        "CI/CD",
+        "Go",
+        "GitOps",
+        "Helm"
+      ]
+    },
+    {
+      "category": "sri-lanka",
       "title": "DevOps Training required in Jaffna Sri Lanka",
       "company": "UrbanPro.com",
       "location": "Jaffna, LK",
@@ -105,32 +121,31 @@
     },
     {
       "category": "sri-lanka",
-      "title": "Senior Platform Engineer",
-      "company": "PaperTrl",
-      "location": "LK",
-      "salary": null,
-      "url": "https://emprego.com/jobs/senior-platform-engineer-bc142625-9270-44aa-a947-63acac47ddc7",
+      "title": "DevOps Engineer",
+      "company": "Horizon Hospitality",
+      "location": "Jaffna, LK",
+      "salary": "600,000–715,000",
+      "url": "https://tophire.ravact.com/jobs/devops-engineer-738384",
       "relocation": false,
       "tags": [
-        "Cloud",
-        "AWS",
-        "Kubernetes",
-        "Terraform",
-        "CI/CD",
-        "Platform"
+        "DevOps"
       ]
     },
     {
       "category": "sri-lanka",
-      "title": "Data QE Engineer  [Senior]",
-      "company": "DataArt",
+      "title": "Engineer - MLOps",
+      "company": "Orysys Limited",
       "location": "Colombo, LK",
       "salary": null,
-      "url": "https://lk.linkedin.com/jobs/view/data-qe-engineer-senior-at-dataart-4506524000",
+      "url": "https://itpro.lk/job/13751/engineer-mlops-at-orysys-limited/",
       "relocation": false,
       "tags": [
+        "DevOps",
         "Cloud",
-        "AWS",
+        "GCP",
+        "Kubernetes",
+        "Terraform",
+        "Docker",
         "CI/CD",
         "Platform",
         "Python",
@@ -139,15 +154,19 @@
     },
     {
       "category": "sri-lanka",
-      "title": "Senior C++ Engineer",
-      "company": "LSEG",
+      "title": "Data QE Engineer  (Senior)",
+      "company": "DataArt",
       "location": "Colombo, LK",
       "salary": null,
-      "url": "https://lk.linkedin.com/jobs/view/senior-c%2B%2B-engineer-at-lseg-4377685846",
+      "url": "https://lk.linkedin.com/jobs/view/data-qe-engineer-senior-at-dataart-4506599851",
       "relocation": false,
       "tags": [
-        "Go",
-        "Linux"
+        "Cloud",
+        "AWS",
+        "CI/CD",
+        "Platform",
+        "Python",
+        "Go"
       ]
     },
     {
@@ -170,18 +189,13 @@
     },
     {
       "category": "sri-lanka",
-      "title": "AI Platform Ops Lead",
-      "company": "Virtusa",
-      "location": "LK",
+      "title": "Senior Engineer / Tech Lead",
+      "company": "BISTEC Global Services",
+      "location": "Colombo, LK",
       "salary": null,
-      "url": "https://lk.linkedin.com/jobs/view/ai-platform-ops-lead-at-virtusa-4507045297",
+      "url": "https://itpro.lk/job/16268/senior-engineer-tech-lead-at-bistec-global-services/",
       "relocation": false,
-      "tags": [
-        "Cloud",
-        "AWS",
-        "CI/CD",
-        "Platform"
-      ]
+      "tags": []
     },
     {
       "category": "sri-lanka",
@@ -201,82 +215,91 @@
     },
     {
       "category": "sri-lanka",
-      "title": "Senior Software Engineer-Back End",
-      "company": "Information Systems Associates Private Limited",
+      "title": "AI Platform Ops Lead",
+      "company": "Virtusa",
       "location": "LK",
       "salary": null,
-      "url": "https://www.airarabiagroupcareers.com/gb/en/job/18127/Senior-Software-Engineer-Back-End",
+      "url": "https://lk.linkedin.com/jobs/view/ai-platform-ops-lead-at-virtusa-4507045297",
       "relocation": false,
       "tags": [
         "Cloud",
+        "AWS",
+        "CI/CD",
+        "Platform"
+      ]
+    },
+    {
+      "category": "sri-lanka",
+      "title": "Senior/Staff/Principal Engineer",
+      "company": "Canonical",
+      "location": "Colombo, LK",
+      "salary": null,
+      "url": "https://lk.linkedin.com/jobs/view/senior-staff-principal-engineer-at-canonical-4487859759",
+      "relocation": false,
+      "tags": [
+        "Cloud",
+        "Kubernetes",
+        "Docker",
+        "Platform",
+        "Python",
         "Go"
       ]
     },
     {
       "category": "sri-lanka",
-      "title": "Senior Platform Engineer",
-      "company": "PaperTrl",
-      "location": "LK",
-      "salary": null,
-      "url": "https://emprego.com/jobs/senior-platform-engineer-bc142625-9270-44aa-a947-63acac47ddc7",
-      "relocation": false,
-      "tags": [
-        "Cloud",
-        "AWS",
-        "Kubernetes",
-        "Terraform",
-        "CI/CD",
-        "Platform"
-      ]
-    },
-    {
-      "category": "sri-lanka",
-      "title": "Senior Software Developer",
-      "company": "MindPlus (Pvt) Ltd",
+      "title": "DevOps Engineer",
+      "company": "Virtusa",
       "location": "Colombo, LK",
       "salary": null,
-      "url": "https://www.careers-page.com/mindplus-pvt-ltd/job/5W76WV93",
+      "url": "https://www.virtusa.com/careers/job-search/global/en/job/P-104063/DevOps-Engineer",
       "relocation": false,
       "tags": [
         "DevOps",
+        "Cloud",
+        "AWS",
         "Azure",
+        "GCP",
+        "Kubernetes",
+        "Docker",
         "CI/CD",
+        "Platform",
+        "Python",
+        "Go",
         "Jenkins"
       ]
     },
     {
       "category": "sri-lanka",
-      "title": "Senior Full Stack Engineer-",
-      "company": "Eliv8 Labs",
+      "title": "SENIOR FULL STACK ENGINEER",
+      "company": "TGT Global",
       "location": "Colombo, LK",
       "salary": null,
-      "url": "https://www.recruit.net/job/full-stack-engineer-jobs/A87463CD0D833601",
+      "url": "https://careers.tgtglobal.com/jobs/8900753-senior-full-stack-engineer",
       "relocation": false,
       "tags": [
-        "Cloud",
-        "AWS",
         "Azure",
-        "GCP",
-        "Docker",
-        "CI/CD",
-        "Platform"
+        "CI/CD"
       ]
     },
     {
       "category": "sri-lanka",
-      "title": "Senior Database Engineer",
-      "company": "LSEG",
+      "title": "Demonstrator – Software Engineering",
+      "company": "KIU University",
+      "location": "Battaramulla, LK",
+      "salary": null,
+      "url": "https://itpro.lk/job/16027/demonstrator-software-engineering-at-kiu-university/",
+      "relocation": false,
+      "tags": []
+    },
+    {
+      "category": "sri-lanka",
+      "title": "Junior Software Engineer",
+      "company": "EGOTECHWORLD PVT LTD",
       "location": "Colombo, LK",
       "salary": null,
-      "url": "https://lk.linkedin.com/jobs/view/senior-database-engineer-at-lseg-4474939943",
+      "url": "https://intern.lk/jobs/junior-software-engineer-86e108",
       "relocation": false,
       "tags": [
-        "DevOps",
-        "Cloud",
-        "AWS",
-        "Azure",
-        "CI/CD",
-        "Platform",
         "Python",
         "Go"
       ]
@@ -359,21 +382,6 @@
       ]
     },
     {
-      "category": "sri-lanka",
-      "title": "Consultant Genesys Cloud CX",
-      "company": "HCLTech Sri Lanka",
-      "location": "Colombo, LK",
-      "salary": null,
-      "url": "https://lk.linkedin.com/jobs/view/consultant-genesys-cloud-cx-at-hcltech-sri-lanka-4502368482",
-      "relocation": false,
-      "tags": [
-        "Cloud",
-        "AWS",
-        "Azure",
-        "Platform"
-      ]
-    },
-    {
       "category": "international",
       "title": "AI Platform Engineer",
       "company": "trivago",
@@ -410,57 +418,40 @@
     },
     {
       "category": "international",
-      "title": "(Senior) Cloud Engineer AWS (m/w/d)",
-      "company": "MRH Trowe",
-      "location": "Frankfurt am Main, Hesse, Germany",
+      "title": "Staff Platform Engineer (m/f/d)",
+      "company": "Ojin",
+      "location": "Berlin, Germany",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4495436586",
+      "url": "https://www.linkedin.com/jobs/view/4501988860",
       "relocation": true,
       "tags": [
-        "DevOps",
         "Cloud",
         "AWS",
         "Azure",
+        "GCP",
         "Terraform",
-        "CI/CD",
+        "Platform",
         "Go"
       ]
     },
     {
       "category": "international",
-      "title": "(Senior) Cloud Engineer Azure (m/w/d)",
-      "company": "MRH Trowe",
-      "location": "Frankfurt am Main, Hesse, Germany",
+      "title": "Senior Platform Engineer",
+      "company": "trivago",
+      "location": "Düsseldorf, North Rhine-Westphalia, Germany",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4495448118",
+      "url": "https://www.linkedin.com/jobs/view/4493763034",
       "relocation": true,
       "tags": [
-        "DevOps",
         "Cloud",
-        "AWS",
-        "Azure",
-        "Terraform",
-        "CI/CD",
-        "Go"
-      ]
-    },
-    {
-      "category": "international",
-      "title": "Staff Platform Engineer",
-      "company": "Haystack People",
-      "location": "Amsterdam, North Holland, Netherlands",
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4505533011",
-      "relocation": true,
-      "tags": [
-        "AWS",
-        "Azure",
+        "GCP",
         "Kubernetes",
         "Terraform",
-        "SRE",
+        "CI/CD",
         "Platform",
         "Go",
-        "Helm"
+        "Linux",
+        "GitOps"
       ]
     },
     {
@@ -530,55 +521,35 @@
     },
     {
       "category": "international",
-      "title": "Principal Software Engineer",
-      "company": "SOURCE.ME",
-      "location": "Amsterdam Area",
+      "title": "Staff Platform Engineer",
+      "company": "Haystack People",
+      "location": "Amsterdam, North Holland, Netherlands",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4496124934",
+      "url": "https://www.linkedin.com/jobs/view/4505533011",
       "relocation": true,
       "tags": [
-        "Cloud",
-        "Azure",
-        "CI/CD",
-        "Platform",
-        "Go"
-      ]
-    },
-    {
-      "category": "international",
-      "title": "UKI Technology Consulting - Microsoft Cloud - Cloud Engineer, Senior Consultant",
-      "company": "EY",
-      "location": "Dublin 2, County Dublin, Ireland",
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4459956513",
-      "relocation": true,
-      "tags": [
-        "DevOps",
-        "Cloud",
         "AWS",
         "Azure",
-        "GCP",
+        "Kubernetes",
         "Terraform",
-        "CI/CD",
+        "SRE",
         "Platform",
-        "Python",
         "Go",
-        "Linux"
+        "Helm"
       ]
     },
     {
       "category": "international",
-      "title": "Senior Software Engineer (Microservices & PostgreSQL)",
-      "company": "Realta",
+      "title": "Senior Cloud Infrastructure Software Engineer",
+      "company": "GCS",
       "location": "Limerick, County Limerick, Ireland",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4506176005",
+      "url": "https://www.linkedin.com/jobs/view/4500965522",
       "relocation": true,
       "tags": [
         "Cloud",
         "AWS",
-        "GCP",
-        "Docker",
+        "Azure",
         "Platform",
         "Go"
       ]
@@ -606,18 +577,59 @@
     },
     {
       "category": "international",
-      "title": "Senior Cloud Infrastructure Software Engineer",
-      "company": "GCS",
-      "location": "Limerick, County Limerick, Ireland",
+      "title": "Senior Machine Learning Infrastructure Engineer, Search Systems",
+      "company": "Etsy",
+      "location": "Dublin, County Dublin, Ireland",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4500965522",
+      "url": "https://www.linkedin.com/jobs/view/4475026283",
       "relocation": true,
       "tags": [
+        "Platform",
+        "Python",
+        "Go"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Principal DevOps Engineer",
+      "company": "Worldline",
+      "location": "Stockholm, Stockholm County, Sweden",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4438691375",
+      "relocation": true,
+      "tags": [
+        "DevOps",
         "Cloud",
         "AWS",
-        "Azure",
+        "Terraform",
+        "Docker",
+        "CI/CD",
         "Platform",
-        "Go"
+        "Python",
+        "Go",
+        "Jenkins"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "DevOps Engineer",
+      "company": "Worldline",
+      "location": "Stockholm, Stockholm County, Sweden",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4473771009",
+      "relocation": true,
+      "tags": [
+        "DevOps",
+        "Cloud",
+        "AWS",
+        "Kubernetes",
+        "Terraform",
+        "Docker",
+        "CI/CD",
+        "Platform",
+        "Python",
+        "Go",
+        "Jenkins"
       ]
     },
     {
@@ -662,23 +674,21 @@
     },
     {
       "category": "international",
-      "title": "Principal DevOps Engineer",
-      "company": "Worldline",
-      "location": "Stockholm, Stockholm County, Sweden",
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4438691375",
+      "title": "Production DevOps Engineer",
+      "company": "Alfa AI",
+      "location": "London Area, UK",
+      "salary": "GBP 120,000–160,000 yearly",
+      "url": "https://www.linkedin.com/jobs/view/4505722595",
       "relocation": true,
       "tags": [
         "DevOps",
-        "Cloud",
-        "AWS",
-        "Terraform",
+        "Kubernetes",
         "Docker",
         "CI/CD",
         "Platform",
         "Python",
         "Go",
-        "Jenkins"
+        "Linux"
       ]
     },
     {
@@ -700,42 +710,58 @@
     },
     {
       "category": "international",
-      "title": "Senior HPC Engineer",
-      "company": "Viridien",
-      "location": "Haywards Heath, England, UK",
+      "title": "Platform Engineer",
+      "company": "Conduct",
+      "location": "London, England, UK",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4428260165",
+      "url": "https://www.linkedin.com/jobs/view/4490757930",
+      "relocation": true,
+      "tags": [
+        "Cloud",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Terraform",
+        "CI/CD",
+        "Platform",
+        "Go"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Senior DevOps Engineer",
+      "company": "Rebellion",
+      "location": "Oxford, England, UK",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4504655903",
       "relocation": true,
       "tags": [
         "DevOps",
         "Cloud",
         "Kubernetes",
-        "Terraform",
-        "Ansible",
         "Docker",
         "CI/CD",
+        "SRE",
         "Platform",
-        "Python",
-        "Linux"
+        "Go",
+        "Jenkins"
       ]
     },
     {
       "category": "international",
-      "title": "Production DevOps Engineer",
-      "company": "Alfa AI",
-      "location": "London Area, UK",
-      "salary": "GBP 120,000–160,000 yearly",
-      "url": "https://www.linkedin.com/jobs/view/4503878820",
+      "title": "Model Release Engineer",
+      "company": "Wayve",
+      "location": "London, England, UK",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4488818986",
       "relocation": true,
       "tags": [
-        "DevOps",
+        "Cloud",
+        "Azure",
         "Kubernetes",
-        "Docker",
-        "CI/CD",
         "Platform",
         "Python",
-        "Go",
-        "Linux"
+        "Go"
       ]
     },
     {
@@ -757,21 +783,42 @@
     },
     {
       "category": "international",
-      "title": "Lead Platform Engineer",
-      "company": "NHS Business Services Authority",
-      "location": "Newcastle Upon Tyne, England, UK",
+      "title": "Platform Engineering Lead",
+      "company": "Descrial",
+      "location": "London, England, UK",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4503717983",
+      "url": "https://www.linkedin.com/jobs/view/4503518727",
       "relocation": true,
       "tags": [
-        "DevOps",
         "Cloud",
         "AWS",
+        "Kubernetes",
         "Terraform",
         "CI/CD",
         "Platform",
+        "Python",
         "Go",
-        "Linux"
+        "GitOps"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Member of Technical Staff - Platform Foundations",
+      "company": "Reflection",
+      "location": "London, England, UK",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4383921106",
+      "relocation": true,
+      "tags": [
+        "Cloud",
+        "AWS",
+        "GCP",
+        "Kubernetes",
+        "Terraform",
+        "CI/CD",
+        "SRE",
+        "Platform",
+        "Go"
       ]
     },
     {
@@ -817,55 +864,37 @@
     },
     {
       "category": "international",
-      "title": "Founding Platform Engineer, AI Deployment",
-      "company": "DeepRec.ai",
-      "location": "London Area, UK",
+      "title": "Member of Technical Staff — Platform Engineering",
+      "company": "Remanence",
+      "location": "London, England, UK",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4497998707",
+      "url": "https://www.linkedin.com/jobs/view/4499279481",
       "relocation": true,
       "tags": [
         "Cloud",
         "Kubernetes",
         "Terraform",
+        "Docker",
         "Platform",
         "Python",
         "Go",
         "Linux",
-        "GitOps",
         "Helm"
       ]
     },
     {
       "category": "international",
-      "title": "Platform Engineer",
-      "company": "Conduct",
+      "title": "Senior Software Engineer - Member of Technical Staff",
+      "company": "Callosum",
       "location": "London, England, UK",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4490757930",
+      "url": "https://www.linkedin.com/jobs/view/4497422668",
       "relocation": true,
       "tags": [
         "Cloud",
         "AWS",
-        "Azure",
-        "GCP",
-        "Terraform",
-        "CI/CD",
-        "Platform",
-        "Go"
-      ]
-    },
-    {
-      "category": "international",
-      "title": "Model Release Engineer",
-      "company": "Wayve",
-      "location": "London, England, UK",
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4488818986",
-      "relocation": true,
-      "tags": [
-        "Cloud",
-        "Azure",
         "Kubernetes",
+        "Terraform",
         "Platform",
         "Python",
         "Go"
@@ -888,26 +917,6 @@
     },
     {
       "category": "international",
-      "title": "Member of Technical Staff - Platform Foundations",
-      "company": "Reflection",
-      "location": "London, England, UK",
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4383921106",
-      "relocation": true,
-      "tags": [
-        "Cloud",
-        "AWS",
-        "GCP",
-        "Kubernetes",
-        "Terraform",
-        "CI/CD",
-        "SRE",
-        "Platform",
-        "Go"
-      ]
-    },
-    {
-      "category": "international",
       "title": "System Engineer",
       "company": "Acceler8 Talent",
       "location": "London Area, UK",
@@ -915,6 +924,27 @@
       "url": "https://www.linkedin.com/jobs/view/4500701605",
       "relocation": true,
       "tags": []
+    },
+    {
+      "category": "international",
+      "title": "Founding Engineer (Backend)",
+      "company": "Arrows",
+      "location": "London Area, UK",
+      "salary": "GBP 100,000–130,000 yearly",
+      "url": "https://www.linkedin.com/jobs/view/4501453565",
+      "relocation": true,
+      "tags": [
+        "Cloud",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Terraform",
+        "Docker",
+        "CI/CD",
+        "Python",
+        "Go"
+      ]
     },
     {
       "category": "international",
@@ -956,22 +986,59 @@
     },
     {
       "category": "international",
-      "title": "Member of Technical Staff — Platform Engineering",
-      "company": "Remanence",
-      "location": "London, England, UK",
+      "title": "Lead Platform Engineer",
+      "company": "NHS Business Services Authority",
+      "location": "Newcastle Upon Tyne, England, UK",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4499279481",
+      "url": "https://www.linkedin.com/jobs/view/4503717983",
+      "relocation": true,
+      "tags": [
+        "DevOps",
+        "Cloud",
+        "AWS",
+        "Terraform",
+        "CI/CD",
+        "Platform",
+        "Go",
+        "Linux"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Founding Platform Engineer, AI Deployment",
+      "company": "DeepRec.ai",
+      "location": "London Area, UK",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4497998707",
       "relocation": true,
       "tags": [
         "Cloud",
+        "Kubernetes",
+        "Terraform",
+        "Platform",
+        "Python",
+        "Go",
+        "Linux",
+        "GitOps",
+        "Helm"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Member of Technical Staff — Training Infrastructure",
+      "company": "Remanence",
+      "location": "London, England, UK",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4499277585",
+      "relocation": true,
+      "tags": [
         "Kubernetes",
         "Terraform",
         "Docker",
         "Platform",
         "Python",
         "Go",
-        "Linux",
-        "Helm"
+        "Linux"
       ]
     },
     {
@@ -990,6 +1057,30 @@
         "Go",
         "Linux",
         "Jenkins"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Senior DevOps Engineer – CRM and Business Platforms",
+      "company": "Deloitte",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4491943739",
+      "relocation": true,
+      "tags": [
+        "DevOps",
+        "Cloud",
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Docker",
+        "CI/CD",
+        "Platform",
+        "Python",
+        "Go",
+        "Linux",
+        "Jenkins",
+        "Helm"
       ]
     },
     {
@@ -1033,17 +1124,32 @@
     },
     {
       "category": "international",
-      "title": "MLOps Engineer - Inference Optimization (Senior)",
-      "company": "Multiverse Computing",
-      "location": "Zaragoza, Aragon, Spain",
+      "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
+      "company": "Affirm",
+      "location": "Spain",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4502144744",
+      "url": "https://www.linkedin.com/jobs/view/4497532675",
       "relocation": true,
       "tags": [
-        "DevOps",
+        "AWS",
+        "Kubernetes",
+        "SRE",
+        "Platform",
+        "Python",
+        "Go"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "MLOps Engineer",
+      "company": "European Tech Recruit",
+      "location": "Zaragoza, Aragon, Spain",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4503957549",
+      "relocation": true,
+      "tags": [
         "Cloud",
         "Kubernetes",
-        "CI/CD",
         "Python",
         "Go"
       ]
@@ -1086,16 +1192,72 @@
     },
     {
       "category": "international",
-      "title": "MLOps Engineer",
-      "company": "European Tech Recruit",
+      "title": "MLOps Engineer - Inference Optimization (Senior)",
+      "company": "Multiverse Computing",
       "location": "Zaragoza, Aragon, Spain",
       "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4503957549",
+      "url": "https://www.linkedin.com/jobs/view/4502144744",
+      "relocation": true,
+      "tags": [
+        "DevOps",
+        "Cloud",
+        "Kubernetes",
+        "CI/CD",
+        "Python",
+        "Go"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Infrastructure Engineer",
+      "company": "FR Consultancy",
+      "location": "Abu Dhabi Emirate, United Arab Emirates",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4507576020",
+      "relocation": true,
+      "tags": [
+        "DevOps",
+        "Cloud",
+        "Go"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "AI Research Engineer",
+      "company": "Hays",
+      "location": "Dubai, United Arab Emirates",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4497919644",
+      "relocation": true,
+      "tags": [
+        "AWS",
+        "Python"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Founding Engineer",
+      "company": "Nameless Ventures",
+      "location": "Dubai, United Arab Emirates",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4497600240",
+      "relocation": true,
+      "tags": [
+        "Go"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Solution Architect",
+      "company": "Deeplight AI",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4503051699",
       "relocation": true,
       "tags": [
         "Cloud",
-        "Kubernetes",
-        "Python",
+        "AWS",
+        "Platform",
         "Go"
       ]
     },
@@ -1109,18 +1271,6 @@
       "relocation": true,
       "tags": [
         "Go"
-      ]
-    },
-    {
-      "category": "international",
-      "title": "Inference Infrastructure Engineer",
-      "company": "ProFound People",
-      "location": "Singapore, Singapore",
-      "salary": null,
-      "url": "https://www.linkedin.com/jobs/view/4501087650",
-      "relocation": true,
-      "tags": [
-        "Python"
       ]
     },
     {
@@ -1139,6 +1289,56 @@
         "CI/CD",
         "Python",
         "Go"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Member of Technical Staff, Production Site Reliability Engineer",
+      "company": "Inferact",
+      "location": "Singapore, Singapore",
+      "salary": "SGD 200,000–400,000 yearly",
+      "url": "https://www.linkedin.com/jobs/view/4503469482",
+      "relocation": true,
+      "tags": [
+        "Cloud",
+        "Kubernetes",
+        "Terraform",
+        "Docker",
+        "Platform",
+        "Python",
+        "Go",
+        "Linux"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Digital Tax (Cloud Architect) - Manager",
+      "company": "PwC Singapore",
+      "location": "Singapore, Singapore",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4483861960",
+      "relocation": true,
+      "tags": [
+        "DevOps",
+        "Cloud",
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "CI/CD",
+        "Platform",
+        "Go"
+      ]
+    },
+    {
+      "category": "international",
+      "title": "Inference Infrastructure Engineer",
+      "company": "ProFound People",
+      "location": "Singapore, Singapore",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4501087650",
+      "relocation": true,
+      "tags": [
+        "Python"
       ]
     }
   ]
